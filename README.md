@@ -9,7 +9,7 @@ This project aims to analyze the business performance, logistics efficiency, and
 
 ## 🛠️ Tools & Technologies Used
 *   **Data Visualization & BI:** Looker Studio (Google Data Studio)
-*   **Data Preparation/Cleaning:** [SQL / Python]
+*   **Data Preparation/Cleaning:** SQL, Python
 *   **Dataset:** Olist E-Commerce Public Dataset (Kaggle)
 
 ## 📊 Dashboard Previews & Key Insights
@@ -18,7 +18,6 @@ This project aims to analyze the business performance, logistics efficiency, and
 <img src="https://i.ibb.co.com/Y7CxRxdy/E-Commerce-1-page-0002.jpg" width="400">
 
 *   **Insight:** The company generated a total revenue of R$ 15.97 Million, with a consistently positive growth trend from 2017 through mid-2018. 
-*   **Product Strategy:** The `cool_stuff` category is the highest revenue contributor for Olist, making it the ideal focus for future marketing campaigns.
 *   **Geographical Gap:** The absolute majority of transaction volume and customer base is concentrated in the Southeast coastal regions (especially São Paulo), indicating untapped market potential in the North and West regions of Brazil.
 
 ### 2. Logistics & Delivery Efficiency
@@ -34,9 +33,8 @@ This project aims to analyze the business performance, logistics efficiency, and
 *   **Actionable Recommendation:** The Quality Control team needs to conduct strict investigations into sellers in the `audio` and `market_place` categories, as these two contribute the most customer complaints and have the worst average ratings (below 4.10).
 
 ## 🚀 Conclusions & Recommendations
-1.  **Marketing Focus:** Allocate promotional budgets to boost product sales in the `cool_stuff` category and target campaigns toward smaller cities with high Customer Spend values.
-2.  **Regional Expansion:** Conduct feasibility research to build distribution centers (fulfillment centers) outside of São Paulo to reduce logistics costs and expand market share into other regions.
-3.  **Quality Audit:** Implement penalty standards or warnings for seller partners in product categories that consistently receive poor reviews.
+1.  **Regional Expansion:** Conduct feasibility research to build distribution centers (fulfillment centers) outside of São Paulo to reduce logistics costs and expand market share into other regions.
+2.  **Quality Audit:** Implement penalty standards or warnings for seller partners in product categories that consistently receive poor reviews.
 
 ---
-*Created by [Dian Nova Harial Putra] - [2026]* | *Let's connect on [LinkedIn](https://www.linkedin.com/in/nova-putra/)!*
+*Created by Dian Nova Harial Putra - 2026* | *Let's connect on [LinkedIn](https://www.linkedin.com/in/nova-putra/)!*
